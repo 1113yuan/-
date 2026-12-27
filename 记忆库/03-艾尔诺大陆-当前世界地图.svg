@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1400" height="1000" viewBox="0 0 1400 1000">
+  <defs>
+    <style>
+      text { font-family: 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif; }
+      .title { font-size: 32px; font-weight: 700; fill: #efe6cf; letter-spacing: 5px; }
+      .subtitle { font-size: 16px; fill: #b9c2c3; letter-spacing: 2px; }
+      .region { font-size: 25px; font-weight: 700; fill: #20252a; }
+      .region-light { font-size: 25px; font-weight: 700; fill: #f1e5da; }
+      .sub { font-size: 16px; fill: #30383b; }
+      .sub-light { font-size: 16px; fill: #e2d5cf; }
+      .place { font-size: 18px; font-weight: 600; fill: #20252a; }
+      .place-light { font-size: 18px; font-weight: 600; fill: #f3e9f7; }
+      .small { font-size: 14px; fill: #30383b; }
+      .legend { font-size: 15px; fill: #e6e0d3; }
+      .note { font-size: 15px; fill: #c7ccca; }
+      .border { fill: none; stroke: #4c4436; stroke-width: 2; stroke-dasharray: 9 7; opacity: .75; }
+    </style>
+    <path id="land" d="M120 180 L190 100 L340 70 L470 100 L580 60 L740 90 L830 70 L960 120 L1110 110 L1240 200 L1290 340 L1250 450 L1310 560 L1210 700 L1080 760 L950 720 L840 780 L690 720 L560 770 L430 690 L330 710 L250 620 L130 580 L100 460 L140 370 L90 280 Z"/>
+    <clipPath id="landClip"><use xlink:href="#land"/></clipPath>
+    <marker id="arrowPurple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#9d78d0"/>
+    </marker>
+    <g id="mountain" fill="none" stroke="#4a4138" stroke-width="2" opacity=".65">
+      <path d="M0 18 L12 0 L24 18 M7 18 L16 6 L26 18"/>
+    </g>
+    <g id="tree" fill="#2f5542" opacity=".72">
+      <path d="M12 0 L2 15 L8 15 L0 27 L24 27 L16 15 L22 15 Z"/>
+      <rect x="10" y="26" width="4" height="8"/>
+    </g>
+    <g id="wave" fill="none" stroke="#66818c" stroke-width="2" opacity=".35">
+      <path d="M0 5 Q10 -2 20 5 T40 5"/>
+    </g>
+  </defs>
+
+  <rect width="1400" height="1000" fill="#10232d"/>
+  <path d="M0 95 H1400" stroke="#2d4249" stroke-width="1"/>
+  <text x="70" y="48" class="title">艾尔诺大陆 · 当前势力图</text>
+  <text x="72" y="78" class="subtitle">黑石堡陷落后 / 长夜军势扩张中</text>
+
+  <use xlink:href="#wave" x="45" y="145"/><use xlink:href="#wave" x="55" y="350"/>
+  <use xlink:href="#wave" x="1300" y="260"/><use xlink:href="#wave" x="1310" y="470"/>
+  <use xlink:href="#wave" x="85" y="745"/><use xlink:href="#wave" x="1150" y="800"/>
+
+  <use xlink:href="#land" fill="#c9ba91" stroke="#e3d5ac" stroke-width="5"/>
+
+  <g clip-path="url(#landClip)">
+    <path d="M120 180 L230 120 L420 105 L480 210 L410 300 L250 325 L120 290 Z" fill="#a98e65" opacity=".82"/>
+    <path d="M470 105 L620 70 L800 110 L855 235 L740 295 L535 265 L480 210 Z" fill="#62475e" opacity=".9"/>
+    <path d="M850 145 L1090 115 L1245 205 L1280 390 L1130 470 L950 420 L840 300 Z" fill="#66866a" opacity=".86"/>
+    <path d="M410 300 L535 265 L740 295 L840 300 L950 420 L920 610 L730 700 L560 650 L450 560 L360 430 Z" fill="#c2a56b" opacity=".9"/>
+    <path d="M100 460 L250 420 L360 430 L390 520 L450 560 L400 690 L250 620 L130 580 Z" fill="#788064" opacity=".86"/>
+    <path d="M400 690 L450 560 L560 650 L730 700 L840 780 L690 720 L560 770 L430 690 Z" fill="#8c7c68" opacity=".8"/>
+    <path d="M950 420 L1130 470 L1250 450 L1310 560 L1210 700 L1080 760 L950 720 L920 610 Z" fill="#b8aa80" opacity=".82"/>
+
+    <path d="M410 300 L535 265 L740 295 L840 300 L950 420 L920 610 L730 700 L560 650 L450 560 L360 430 Z" class="border" stroke="#775e2e"/>
+    <path d="M470 105 L620 70 L800 110 L855 235 L740 295 L535 265 L480 210 Z" class="border" stroke="#3b293d"/>
+    <path d="M850 145 L1090 115 L1245 205 L1280 390 L1130 470 L950 420 L840 300 Z" class="border" stroke="#355541"/>
+
+    <path d="M360 430 L450 350 L550 370 L600 480 L540 580 L450 560 L390 520 Z" fill="#59406f" opacity=".96" stroke="#b18bd7" stroke-width="3"/>
+    <path d="M385 448 L450 375 L530 390 L575 475 L525 555 L452 540 L410 505 Z" fill="none" stroke="#9d78d0" stroke-width="2" stroke-dasharray="5 5" opacity=".75"/>
+
+    <g>
+      <use xlink:href="#mountain" x="235" y="405"/><use xlink:href="#mountain" x="280" y="390"/>
+      <use xlink:href="#mountain" x="310" y="515"/><use xlink:href="#mountain" x="350" y="535"/>
+      <use xlink:href="#mountain" x="455" y="610"/><use xlink:href="#mountain" x="505" y="640"/>
+    </g>
+    <g>
+      <use xlink:href="#tree" x="970" y="300"/><use xlink:href="#tree" x="1020" y="335"/>
+      <use xlink:href="#tree" x="1090" y="310"/><use xlink:href="#tree" x="1140" y="350"/>
+      <use xlink:href="#tree" x="990" y="385"/><use xlink:href="#tree" x="1170" y="285"/>
+    </g>
+  </g>
+
+  <text x="285" y="185" text-anchor="middle" class="region">月蚀荒原</text>
+  <text x="285" y="214" text-anchor="middle" class="sub">狼人氏族</text>
+  <text x="640" y="155" text-anchor="middle" class="region-light">永夜领</text>
+  <text x="640" y="184" text-anchor="middle" class="sub-light">吸血鬼家系</text>
+  <text x="1050" y="230" text-anchor="middle" class="region">妖族古林</text>
+  <text x="1050" y="259" text-anchor="middle" class="sub">妖族诸部</text>
+
+  <g transform="translate(695 320)">
+    <circle r="11" fill="#f1dfaa" stroke="#6f5b30" stroke-width="2"/>
+    <path d="M-18 0 H18 M0 -18 V18" stroke="#6f5b30" stroke-width="2"/>
+  </g>
+  <text x="722" y="316" class="place">白曜圣城</text>
+  <text x="722" y="340" class="small">圣晖教团</text>
+
+  <g transform="translate(805 445)" fill="#6f5122">
+    <path d="M0 -15 L5 -5 L16 -4 L8 4 L10 15 L0 9 L-10 15 L-8 4 L-16 -4 L-5 -5 Z"/>
+  </g>
+  <text x="832" y="440" class="place">塞恩王都</text>
+  <text x="785" y="535" text-anchor="middle" class="region">塞恩王国</text>
+  <text x="785" y="563" text-anchor="middle" class="sub">王族与地方贵族</text>
+
+  <path d="M330 470 Q375 415 435 405 Q490 410 535 470" fill="none" stroke="#d2b2f0" stroke-width="5" marker-end="url(#arrowPurple)"/>
+  <path d="M548 468 Q650 435 755 455" fill="none" stroke="#9d78d0" stroke-width="3" stroke-dasharray="10 8" marker-end="url(#arrowPurple)"/>
+  <text x="645" y="420" text-anchor="middle" class="small">潜在扩张方向</text>
+
+  <g transform="translate(330 470)">
+    <path d="M0 -15 L15 12 L-15 12 Z" fill="#b18bd7" stroke="#33233f" stroke-width="2"/>
+  </g>
+  <text x="295" y="445" text-anchor="middle" class="place-light">山寨</text>
+
+  <g transform="translate(435 405)">
+    <circle r="10" fill="#342a3b" stroke="#c0a0dc" stroke-width="2"/>
+    <path d="M-6 -6 L6 6 M6 -6 L-6 6" stroke="#e4d2ef" stroke-width="2"/>
+  </g>
+  <text x="435" y="377" text-anchor="middle" class="place-light">灰林镇遗址</text>
+
+  <g transform="translate(535 470)">
+    <rect x="-13" y="-13" width="26" height="26" fill="#d2b2f0" stroke="#33233f" stroke-width="2"/>
+    <path d="M-13 -13 L-7 -13 L-7 -7 L0 -7 L0 -13 L7 -13 L7 -7 L13 -7" fill="none" stroke="#33233f" stroke-width="2"/>
+  </g>
+  <text x="575" y="497" text-anchor="middle" class="place-light">黑石堡</text>
+  <text x="430" y="585" text-anchor="middle" class="region-light">长夜军势</text>
+  <text x="430" y="612" text-anchor="middle" class="sub-light">失志晚当前控制区</text>
+
+  <text x="245" y="555" text-anchor="middle" class="place">灰岭</text>
+  <text x="245" y="581" text-anchor="middle" class="small">哥布林部族</text>
+  <text x="580" y="685" text-anchor="middle" class="place">妖兽荒野</text>
+  <text x="580" y="711" text-anchor="middle" class="small">高阶妖兽与兽潮频发区</text>
+  <text x="1090" y="575" text-anchor="middle" class="place">南部城邦</text>
+  <text x="1090" y="601" text-anchor="middle" class="small">尚未直接卷入战争</text>
+
+  <g transform="translate(1295 145)">
+    <text x="0" y="-32" text-anchor="middle" class="subtitle">N</text>
+    <path d="M0 -24 L10 12 L0 7 L-10 12 Z" fill="#d8ceb7"/>
+    <path d="M0 7 V32" stroke="#d8ceb7" stroke-width="2"/>
+  </g>
+
+  <rect x="55" y="825" width="1290" height="135" rx="12" fill="#182f39" stroke="#3c5056"/>
+  <g transform="translate(90 858)">
+    <rect width="22" height="14" fill="#59406f" stroke="#b18bd7"/>
+    <text x="32" y="13" class="legend">长夜军势</text>
+  </g>
+  <g transform="translate(300 858)">
+    <rect width="22" height="14" fill="#c2a56b" stroke="#775e2e"/>
+    <text x="32" y="13" class="legend">塞恩王国</text>
+  </g>
+  <g transform="translate(510 858)">
+    <rect width="22" height="14" fill="#62475e"/>
+    <text x="32" y="13" class="legend">吸血鬼</text>
+  </g>
+  <g transform="translate(700 858)">
+    <rect width="22" height="14" fill="#a98e65"/>
+    <text x="32" y="13" class="legend">狼人</text>
+  </g>
+  <g transform="translate(860 858)">
+    <rect width="22" height="14" fill="#66866a"/>
+    <text x="32" y="13" class="legend">妖族</text>
+  </g>
+  <g transform="translate(1030 858)">
+    <rect width="22" height="14" fill="#788064"/>
+    <text x="32" y="13" class="legend">哥布林与荒野</text>
+  </g>
+  <text x="90" y="908" class="note">已控制：山寨 — 灰林镇周边 — 黑石堡　｜　灰林镇已毁　｜　紫色虚线为各方推测的扩张方向</text>
+  <text x="90" y="938" class="note">叙事示意图：距离与边界非严格比例。各族已通过战报，将长夜军势标记为独立且持续扩张的势力。</text>
+</svg>
